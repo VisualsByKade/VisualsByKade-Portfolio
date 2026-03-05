@@ -14,174 +14,98 @@
         @media (max-width: 768px) { .custom-cursor { display: none; } * { cursor: auto !important; } }
         .custom-cursor { position: fixed; top: 0; left: 0; width: 24px; height: 24px; pointer-events: none; z-index: 100000; mix-blend-mode: difference; transition: transform 0.1s ease-out; }
         .hidden-modal { display: none; }
-        .bg-alpha { background: linear-gradient(135deg, #1e1e1e 0%, #000000 100%); }
     </style>
 </head>
 <body>
 
     <div id="cursor" class="custom-cursor hidden md:block">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M0 0 L8 22 L11 14 L20 11 Z" fill="white" />
-        </svg>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 0 L8 22 L11 14 L20 11 Z" fill="white" /></svg>
     </div>
 
-    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 py-6 bg-transparent">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
-            <div onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="flex-shrink-0 cursor-pointer">
-                <span class="font-black text-2xl tracking-tighter text-white uppercase">
-                    VISUALS<span class="text-red-600">BY</span>KADE
-                </span>
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 py-6">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <div onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="cursor-pointer font-black text-2xl text-white">
+                VISUALS<span class="text-red-600">BY</span>KADE
             </div>
-            <div class="hidden md:flex items-center space-x-6">
-                <a href="#work" class="text-sm font-bold text-zinc-400 hover:text-white transition-all">Work</a>
-                <a href="#services" class="text-sm font-bold text-zinc-400 hover:text-white transition-all">Services</a>
-                <a href="#contact" class="bg-red-600 text-white px-6 py-2.5 rounded-full font-black tracking-wide hover:bg-red-700 transition-all shadow-lg">Hire Me</a>
+            <div class="hidden md:flex items-center space-x-6 text-sm font-bold text-zinc-400">
+                <a href="#work" class="hover:text-white">Work</a>
+                <a href="#services" class="hover:text-white">Services</a>
+                <a href="#contact" class="bg-red-600 text-white px-6 py-2.5 rounded-full font-black hover:bg-red-700 transition-all shadow-lg">Hire Me</a>
             </div>
         </div>
     </nav>
 
-    <section class="relative pt-40 pb-24 flex flex-col items-center justify-center min-h-screen text-center">
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-blue-600/5 rounded-full blur-[120px] pointer-events-none"></div>
-        <div class="max-w-5xl mx-auto px-4 relative z-10">
-            <div class="inline-flex items-center gap-2 px-4 py-2 bg-zinc-900/80 border border-white/10 rounded-full mb-10 text-xs font-semibold text-zinc-300">
-                <span class="w-2.5 h-2.5 rounded-full bg-red-600 shadow-[0_0_8px_red] animate-pulse"></span>
-                Accepting new projects
+    <section class="relative pt-40 pb-24 flex flex-col items-center justify-center min-h-screen text-center px-4">
+        <div class="max-w-5xl mx-auto relative z-10">
+            <div class="inline-flex items-center gap-2 px-4 py-2 bg-zinc-900 border border-white/10 rounded-full mb-10 text-xs font-semibold text-zinc-300">
+                <span class="w-2.5 h-2.5 rounded-full bg-red-600 animate-pulse"></span> Accepting projects
             </div>
             <h1 class="text-6xl md:text-8xl lg:text-9xl font-black tracking-tight mb-8 text-white leading-[0.9]">
-                Hook. Retention.<br/>
-                <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-400">Virality.</span>
+                Hook. Retention.<br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-blue-400">Virality.</span>
             </h1>
-            <p class="max-w-2xl mx-auto text-lg md:text-xl text-zinc-400 normal-case mb-12">
-                I transform raw footage into unskippable Shorts. Specialized in <span class="text-red-600 font-bold uppercase">high-retention</span> edits for Alpha podcasters and top-tier creators.
-            </p>
-            <div class="flex flex-col sm:flex-row gap-5 justify-center">
-                <a href="#work" class="bg-blue-600 text-white px-12 py-5 rounded-full font-black uppercase tracking-widest shadow-2xl hover:bg-red-600 transition-all flex items-center gap-3">
-                    View Work <i data-lucide="play" class="fill-current w-5 h-5"></i>
-                </a>
-            </div>
+            <p class="max-w-2xl mx-auto text-lg text-zinc-400 normal-case mb-12">I transform raw footage into unskippable Shorts. Specialized in <span class="text-red-600 font-bold uppercase">high-retention</span> edits.</p>
+            <a href="#work" class="bg-blue-600 text-white px-12 py-5 rounded-full font-black uppercase tracking-widest hover:bg-red-600 transition-all inline-flex items-center gap-3">View Work <i data-lucide="play" class="fill-current w-5 h-5"></i></a>
         </div>
     </section>
 
-    <section id="method" class="py-24 bg-zinc-950 border-y border-white/5">
-        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-16 items-center">
+    <section id="method" class="py-24 bg-zinc-950 border-y border-white/5 px-4">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
             <div class="bg-[#141416] border border-white/10 rounded-2xl p-6 shadow-2xl font-mono relative overflow-hidden">
-                <div class="flex justify-between mb-8 border-b border-white/5 pb-4">
-                    <div class="flex items-center gap-2 text-zinc-500 text-[10px]">
-                        <div class="w-2 h-2 rounded-full bg-red-600 shadow-[0_0_5px_red]"></div> SEQUENCE_01
-                    </div>
-                    <div class="text-[10px] text-zinc-500">00:00:03:12</div>
+                <div class="flex justify-between mb-8 border-b border-white/5 pb-4 text-[10px] text-zinc-500">
+                    <div>SEQUENCE_01</div><div>00:00:03:12</div>
                 </div>
                 <div class="space-y-3">
-                    <div class="flex gap-2">
-                        <div class="w-8 h-8 bg-zinc-800 rounded flex items-center justify-center text-[10px] text-zinc-500">V2</div>
-                        <div class="flex-1 bg-red-900/20 border border-red-500/40 rounded px-3 flex items-center"><span class="text-[9px] text-red-500 font-bold">DYNAMIC_HOOK.PNG</span></div>
-                    </div>
-                    <div class="flex gap-2">
-                        <div class="w-8 h-8 bg-zinc-800 rounded flex items-center justify-center text-[10px] text-zinc-500">V1</div>
-                        <div class="w-1/3 bg-blue-900/20 border border-blue-500/40 rounded px-3 flex items-center"><span class="text-[9px] text-blue-500 font-bold">CAM_A.MP4</span></div>
-                        <div class="flex-1 bg-blue-900/20 border border-blue-500/40 rounded px-3 flex items-center"><span class="text-[9px] text-blue-500 font-bold">ZOOM_IN.MP4</span></div>
-                    </div>
-                    <div class="flex gap-2">
-                        <div class="w-8 h-8 bg-zinc-800 rounded flex items-center justify-center text-[10px] text-zinc-500">A1</div>
-                        <div class="flex-1 bg-green-900/20 border border-green-500/40 rounded px-3 flex items-center"><span class="text-[9px] text-green-500 font-bold">IMPACT_SFX.WAV</span></div>
-                    </div>
+                    <div class="flex gap-2"><div class="w-8 h-8 bg-zinc-800 rounded flex items-center justify-center text-[10px]">V2</div><div class="flex-1 bg-red-900/20 border border-red-500/40 rounded px-3 flex items-center text-[9px] text-red-500 font-bold">DYNAMIC_HOOK.PNG</div></div>
+                    <div class="flex gap-2"><div class="w-8 h-8 bg-zinc-800 rounded flex items-center justify-center text-[10px]">V1</div><div class="flex-1 bg-blue-900/20 border border-blue-500/40 rounded px-3 flex items-center text-[9px] text-blue-500 font-bold">CAM_A_EDIT.MP4</div></div>
+                    <div class="flex gap-2"><div class="w-8 h-8 bg-zinc-800 rounded flex items-center justify-center text-[10px]">A1</div><div class="flex-1 bg-green-900/20 border border-green-500/40 rounded px-3 flex items-center text-[9px] text-green-500 font-bold">IMPACT_SFX.WAV</div></div>
                 </div>
                 <div class="absolute top-0 bottom-0 left-[40%] w-px bg-red-600 shadow-[0_0_10px_red]"></div>
             </div>
-            <div class="text-left">
-                <h2 class="text-4xl font-black text-white mb-6">DOMINATE THE <span class="text-blue-600">ALGORITHM</span></h2>
-                <div class="space-y-6">
-                    <div class="flex gap-4">
-                        <i data-lucide="flame" class="text-red-600 w-6 h-6"></i>
-                        <div>
-                            <h4 class="font-bold text-white uppercase">Visual Hooks</h4>
-                            <p class="text-sm text-zinc-500 normal-case">Stopping the scroll in the first 3 seconds is my priority.</p>
-                        </div>
-                    </div>
-                    <div class="flex gap-4">
-                        <i data-lucide="activity" class="text-blue-600 w-6 h-6"></i>
-                        <div>
-                            <h4 class="font-bold text-white uppercase">Retention Pacing</h4>
-                            <p class="text-sm text-zinc-500 normal-case">Fast-cut editing that keeps eyes glued to the screen.</p>
-                        </div>
-                    </div>
+            <div class="text-left"><h2 class="text-4xl font-black text-white mb-6">DOMINATE THE <span class="text-blue-600">ALGORITHM</span></h2><p class="text-zinc-500 normal-case">Every cut, transition, and sound effect is mathematically placed to hold attention.</p></div>
+        </div>
+    </section>
+
+    <section id="work" class="py-24 max-w-7xl mx-auto px-4 text-center">
+        <h2 class="text-4xl font-black text-white mb-16 uppercase">Selected <span class="text-blue-600">Works</span></h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div onclick="openModal('https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4')" class="group relative aspect-[9/16] bg-zinc-900 rounded-[2rem] border border-white/5 overflow-hidden hover:scale-[1.02] transition-all cursor-pointer">
+                <img src="https://images.unsplash.com/photo-1552581234-26160f608093?w=400" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-all">
+                <div class="absolute inset-0 flex items-center justify-center"><i data-lucide="play" class="fill-white text-white w-12 h-12 opacity-0 group-hover:opacity-100 transition-opacity"></i></div>
+                <div class="absolute bottom-0 p-8 text-left">
+                    <span class="text-[10px] font-bold bg-white/10 px-3 py-1 rounded-full text-white mb-2 inline-block uppercase">Dark Psychology</span>
+                    <h3 class="font-black text-xl text-white uppercase">Alpha Edit</h3>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="work" class="py-24 max-w-7xl mx-auto px-4">
-        <h2 class="text-4xl font-black text-white mb-16 text-center">SELECTED <span class="text-blue-600">WORKS</span></h2>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div onclick="openModal('https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4')" class="group relative aspect-[9/16] bg-zinc-900 rounded-[2rem] border border-white/5 overflow-hidden hover:scale-[1.02] transition-all duration-500 shadow-2xl cursor-pointer">
-                <img src="https://images.unsplash.com/photo-1552581234-26160f608093?w=400" class="w-full h-full object-cover opacity-60 group-hover:opacity-100 transition-all">
-                <div class="absolute inset-0 flex items-center justify-center">
-                    <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center scale-0 group-hover:scale-100 transition-transform shadow-[0_0_20px_blue]">
-                        <i data-lucide="play" class="fill-white text-white"></i>
-                    </div>
-                </div>
-                <div class="absolute bottom-0 p-8 text-left">
-                    <span class="text-[10px] font-bold bg-white/10 px-3 py-1 rounded-full text-white mb-2 inline-block">ALPHA CONTENT</span>
-                    <h3 class="font-black text-xl text-white">ELITE MINDSET</h3>
-                </div>
-            </div>
-            </div>
-    </section>
-
-    <section id="contact" class="py-32 bg-black px-4">
-        <div class="max-w-3xl mx-auto text-center">
+    <section id="contact" class="py-32 bg-black px-4 text-center">
+        <div class="max-w-3xl mx-auto">
             <h2 class="text-7xl font-black text-white mb-12 opacity-10 select-none uppercase">Contact</h2>
             <form id="contactForm" class="bg-zinc-900/50 border border-white/5 p-10 rounded-3xl text-left space-y-6">
                 <div class="grid md:grid-cols-2 gap-6">
-                    <input name="name" type="text" placeholder="NAME" class="bg-zinc-800/50 border border-white/10 p-4 rounded-xl text-white outline-none focus:border-blue-600 transition-all" required>
-                    <input name="email" type="email" placeholder="EMAIL" class="bg-zinc-800/50 border border-white/10 p-4 rounded-xl text-white outline-none focus:border-blue-600 transition-all" required>
+                    <input name="name" type="text" placeholder="NAME" class="bg-zinc-800/50 border border-white/10 p-4 rounded-xl text-white outline-none focus:border-blue-600 w-full" required>
+                    <input name="email" type="email" placeholder="EMAIL" class="bg-zinc-800/50 border border-white/10 p-4 rounded-xl text-white outline-none focus:border-blue-600 w-full" required>
                 </div>
-                <input name="subject" type="text" placeholder="SUBJECT" class="w-full bg-zinc-800/50 border border-white/10 p-4 rounded-xl text-white outline-none focus:border-blue-600 transition-all" required>
-                <textarea name="message" rows="4" placeholder="HOW CAN I HELP YOUR CHANNEL?" class="w-full bg-zinc-800/50 border border-white/10 p-4 rounded-xl text-white outline-none focus:border-blue-600 transition-all resize-none" required></textarea>
-                <button type="submit" id="submitBtn" class="w-full bg-blue-600 hover:bg-red-600 py-5 rounded-xl text-white font-black tracking-widest transition-all shadow-xl">SEND MESSAGE</button>
+                <button type="submit" id="submitBtn" class="w-full bg-blue-600 hover:bg-red-600 py-5 rounded-xl text-white font-black tracking-widest transition-all">SEND MESSAGE</button>
             </form>
         </div>
     </section>
 
     <div id="videoModal" class="fixed inset-0 z-[100] hidden-modal flex items-center justify-center bg-black/95 backdrop-blur-3xl p-4">
         <button onclick="closeModal()" class="absolute top-8 right-8 text-white hover:text-red-600 transition-colors"><i data-lucide="x" class="w-10 h-10"></i></button>
-        <div class="w-full max-w-[400px] aspect-[9/16] bg-black rounded-[2rem] overflow-hidden border border-white/10">
-            <video id="modalVideo" src="" autoPlay loop controls class="w-full h-full object-cover"></video>
-        </div>
+        <div class="w-full max-w-[400px] aspect-[9/16] bg-black rounded-[2rem] overflow-hidden border border-white/10"><video id="modalVideo" src="" autoPlay loop controls class="w-full h-full object-cover"></video></div>
     </div>
 
     <script>
         lucide.createIcons();
-
-        // Cursor Logic
         const cursor = document.getElementById('cursor');
-        document.addEventListener('mousemove', (e) => {
-            cursor.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`;
-        });
-
-        // Navbar Logic
-        window.addEventListener('scroll', () => {
-            const nav = document.getElementById('navbar');
-            if (window.scrollY > 50) { nav.classList.add('bg-black/90', 'backdrop-blur-md', 'py-4'); nav.classList.remove('py-6'); }
-            else { nav.classList.remove('bg-black/90', 'backdrop-blur-md', 'py-4'); nav.classList.add('py-6'); }
-        });
-
-        // Modal Logic
-        const modal = document.getElementById('videoModal');
-        const mVideo = document.getElementById('modalVideo');
+        document.addEventListener('mousemove', (e) => { cursor.style.transform = `translate3d(${e.clientX}px, ${e.clientY}px, 0)`; });
+        window.addEventListener('scroll', () => { const nav = document.getElementById('navbar'); if (window.scrollY > 50) { nav.classList.add('bg-black/90', 'backdrop-blur-md', 'py-4'); nav.classList.remove('py-6'); } else { nav.classList.remove('bg-black/90', 'backdrop-blur-md', 'py-4'); nav.classList.add('py-6'); } });
+        const modal = document.getElementById('videoModal'); const mVideo = document.getElementById('modalVideo');
         function openModal(url) { mVideo.src = url; modal.classList.remove('hidden-modal'); document.body.style.overflow = 'hidden'; }
         function closeModal() { modal.classList.add('hidden-modal'); mVideo.src = ''; document.body.style.overflow = 'auto'; }
-
-        // Form Logic
-        document.getElementById('contactForm').addEventListener('submit', (e) => {
-            e.preventDefault();
-            const btn = document.getElementById('submitBtn');
-            btn.innerHTML = "SENT!"; btn.classList.add('bg-green-600');
-            setTimeout(() => {
-                const mailto = `mailto:visualsbykade@gmail.com?subject=${e.target.subject.value}&body=Message from ${e.target.name.value}: %0D%0A${e.target.message.value}`;
-                window.location.href = mailto;
-            }, 500);
-        });
+        document.getElementById('contactForm').addEventListener('submit', (e) => { e.preventDefault(); document.getElementById('submitBtn').innerHTML = "OPENING EMAIL..."; setTimeout(() => { window.location.href = `mailto:visualsbykade@gmail.com?subject=Inquiry&body=From: ${e.target.name.value}`; }, 500); });
     </script>
 </body>
 </html>
